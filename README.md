@@ -165,3 +165,14 @@ This project is licensed under the [MIT License](LICENSE) — free for personal,
 ## 🌟 Show Your Support
 
 If this tool saved you time testing your Google Forms or Google Sheets workflows, consider giving it a **Star ⭐** on GitHub!
+
+---
+
+## Project Structure
+
+```text
+├── fill_form.py         # Zero-bloat CLI entrypoint and form parser/submitter
+├── requirements.txt     # Python dependencies (requests>=2.28.0)
+├── SECURITY.md          # Responsible use & security policy
+└── LICENSE              # MIT License
+```
